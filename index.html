@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#7c8cff" />
+  <title>Ø¨Ù†Ùƒ Ø§Ù„Ø£Ø³Ø¦Ù„Ø© â€” ØµØ­ ÙˆÙ„Ø§ Ø®Ø·Ø£</title>
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">ØŸ</span>
+      <div class="brand-text"><strong>Ø¨Ù†Ùƒ Ø§Ù„Ø£Ø³Ø¦Ù„Ø©</strong><small>ØµØ­ ÙˆÙ„Ø§ Ø®Ø·Ø£</small></div>
+    </div>
+    <nav class="top-links" aria-label="Ø±ÙˆØ§Ø¨Ø· Ø³Ø±ÙŠØ¹Ø©">
+      <a href="../">Ø§Ù„Ø­Ø±ÙˆÙ</a>
+      <a href="../numbers/">Ø§Ù„Ø£Ø±Ù‚Ø§Ù…</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Ø§Ù„ØµÙØ­Ø© Ø§Ù„Ø£ÙˆÙ„Ù‰ -->
+    <section id="home" class="screen active" aria-label="Ø§Ø®ØªÙŠØ§Ø± Ø§Ù„Ù…Ø§Ø¯Ø©">
+      <div class="hero panel">
+        <span class="eyebrow">Ù…Ø±Ø§Ø¬Ø¹Ø© Ø³Ø±ÙŠØ¹Ø©</span>
+        <h1>ØµØ­ ÙˆÙ„Ø§ Ø®Ø·Ø£ØŸ</h1>
+        <p>Ø§Ø®ØªØ§Ø± Ø§Ù„Ù…Ø§Ø¯Ø©ØŒ Ø«Ù… Ø§Ø¨Ø¯Ø£ Ù…Ù† Ø£ÙŠ ÙØµÙ„ Ø£Ùˆ Ø§ÙƒÙ„ Ø§Ù„Ø£Ø³Ø¦Ù„Ø© ÙÙŠ Ù…Ø±Ø© ÙˆØ§Ø­Ø¯Ø©. Ø§Ù„Ø³Ø¤Ø§Ù„ Ù‡ÙŠØ¸Ù‡Ø±ØŒ ÙˆØ¥Ø°Ø§ ØºÙ„Ø·Øª Ù‡ØªÙ„Ø§Ù‚ÙŠ Ø§Ù„Ø¥Ø¬Ø§Ø¨Ø© Ø§Ù„ØµØ­ Ø¨Ø¹Ø¯ÙŠÙ† â€” Ù…Ù† ØºÙŠØ± Ù…Ø§ Ù†Ù‚Ù„ ØµÙØ­Ø© Ù„ÙˆØ­Ø¯Ù†Ø§.</p>
+      </div>
+      <div id="subjectGrid" class="subject-grid"></div>
+    </section>
+
+    <!-- Ø§Ù„ÙØµÙˆÙ„ -->
+    <section id="chapters" class="screen" aria-label="Ø§Ø®ØªÙŠØ§Ø± Ø§Ù„ÙØµÙ„">
+      <div class="section-head panel">
+        <button id="chaptersBack" class="small-btn" type="button">â† Ø§Ù„Ù…ÙˆØ§Ø¯</button>
+        <div><h2 id="chaptersTitle"></h2><p id="chaptersDesc"></p></div>
+      </div>
+      <div id="chapterGrid" class="chapter-grid"></div>
+    </section>
+
+    <!-- Ø§Ù„Ø£Ø³Ø¦Ù„Ø© -->
+    <section id="quiz" class="screen" aria-label="Ø§Ù„Ø³Ø¤Ø§Ù„">
+      <div class="quiz-top panel">
+        <button id="quizBack" class="small-btn" type="button">â† Ø±Ø¬ÙˆØ¹</button>
+        <div class="quiz-meta"><span id="quizLabel"></span><strong id="progress"></strong></div>
+        <div class="score-pill">Ø§Ù„Ù†ØªÙŠØ¬Ø© <b id="score">0</b></div>
+      </div>
+      <div class="progress-track" aria-hidden="true"><div id="progressFill"></div></div>
+
+      <article class="question-card">
+        <div class="q-head">
+          <span id="qNumber" class="q-number"></span>
+          <span id="qBadge" class="q-badge"></span>
+        </div>
+        <h2 id="questionText"></h2>
+
+        <div class="answer-grid">
+          <button id="btnTrue" class="answer-btn true" type="button"><span>âœ…</span><b>ØµØ­</b></button>
+          <button id="btnFalse" class="answer-btn false" type="button"><span>âŒ</span><b>Ø®Ø·Ø£</b></button>
+        </div>
+
+        <div id="feedback" class="feedback" hidden></div>
+
+        <div class="nav-row">
+          <button id="prevBtn" class="small-btn" type="button" disabled>â† Ø§Ù„Ø³Ø§Ø¨Ù‚</button>
+          <button id="nextBtn" class="primary-btn" type="button" disabled>Ø§Ù„Ø³Ø¤Ø§Ù„ Ø§Ù„ØªØ§Ù„ÙŠ â†’</button>
+        </div>
+        <p class="hint">Ø§Ø®ØªØ§Ø± Ø§Ù„Ø¥Ø¬Ø§Ø¨Ø©ØŒ ÙˆØ¨Ø¹Ø¯ÙŠÙ† Ø§Ø¶ØºØ· Â«Ø§Ù„Ø³Ø¤Ø§Ù„ Ø§Ù„ØªØ§Ù„ÙŠÂ» Ø¹Ø´Ø§Ù† ØªÙ†ØªÙ‚Ù„.</p>
+      </article>
+    </section>
+
+    <!-- Ø§Ù„Ù†ØªÙŠØ¬Ø© -->
+    <section id="result" class="screen" aria-label="Ø§Ù„Ù†ØªÙŠØ¬Ø©">
+      <div class="panel result-card">
+        <div class="result-icon">ðŸ“‹</div>
+        <span id="resultTitle" class="eyebrow">Ø®Ù„ØµØª Ø§Ù„Ù…Ø±Ø§Ø¬Ø¹Ø©</span>
+        <h1 id="resultScore"></h1>
+        <p id="resultDetails"></p>
+        <div id="wrongList" class="wrong-list"></div>
+        <div class="result-actions">
+          <button id="reviewBtn" class="small-btn" type="button">Ø±Ø§Ø¬Ø¹ Ø§Ù„Ø£Ø®Ø·Ø§Ø¡</button>
+          <button id="retryBtn" class="small-btn" type="button">Ø£Ø¹Ø¯ Ø§Ù„Ø£Ø³Ø¦Ù„Ø©</button>
+          <button id="resultHomeBtn" class="primary-btn" type="button">Ø§Ù„ØµÙØ­Ø© Ø§Ù„Ø£ÙˆÙ„Ù‰</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="data.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
