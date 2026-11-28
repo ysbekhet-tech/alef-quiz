@@ -20,7 +20,7 @@
   function renderSubjects() {
     $('#subjectGrid').innerHTML = DATA.subjects.map(subject => `
       <button class="subject-card ${subject.id}" type="button" data-id="${subject.id}">
-        <span class="icon">${subject.id === 'dev' ? '🧠' : '🤝'}</span>
+        <span class="icon">${{ dev: '🧠', incl: '🤝', law: '⚖️' }[subject.id] || '📚'}</span>
         <strong>${subject.title}</strong>
         <small>${subject.desc}</small>
         <span class="count">${ar(subjectQuestions(subject).length)} سؤال</span>
